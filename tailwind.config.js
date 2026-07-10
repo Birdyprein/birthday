@@ -9,17 +9,18 @@ export default {
         serif: ['"Noto Serif SC"', '"Playfair Display"', 'serif'],
       },
       colors: {
-        rose: {
-          50: '#fff1f3',
-          100: '#ffe0e6',
-          200: '#ffc7d1',
-          300: '#ff9db0',
-          400: '#ff6b8a',
-          500: '#f93d66',
-          600: '#e71d4d',
-          700: '#c1123d',
-          800: '#a11238',
-          900: '#8a1336',
+        navy: {
+          50: '#e8f0f8',
+          100: '#c5d9ed',
+          200: '#9ebfe0',
+          300: '#76a4d3',
+          400: '#5b8fc9',
+          500: '#3b82f6',
+          600: '#2563eb',
+          700: '#1d4ed8',
+          800: '#1e3a5f',
+          900: '#0f2440',
+          950: '#0a1628',
         },
         gold: {
           50: '#fffbeb',
@@ -59,8 +60,8 @@ export default {
           '100%': { opacity: '1' },
         },
         pulseGlow: {
-          '0%, 100%': { boxShadow: '0 0 20px rgba(255, 182, 193, 0.4)' },
-          '50%': { boxShadow: '0 0 40px rgba(255, 182, 193, 0.8)' },
+          '0%, 100%': { boxShadow: '0 0 20px rgba(59, 130, 246, 0.4)' },
+          '50%': { boxShadow: '0 0 40px rgba(59, 130, 246, 0.8)' },
         },
         gradientShift: {
           '0%, 100%': { backgroundPosition: '0% 50%' },

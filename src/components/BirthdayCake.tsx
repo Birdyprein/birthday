@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 
 interface Confetti {
   id: number;
@@ -9,7 +9,7 @@ interface Confetti {
   size: number;
 }
 
-const COLORS = ['#FFB6C1', '#FF69B4', '#FFD700', '#FFA500', '#FF1493', '#FFC0CB'];
+const COLORS = ['#93c5fd', '#60a5fa', '#3b82f6', '#fbbf24', '#f59e0b', '#fde047'];
 
 export default function BirthdayCake() {
   const [candlesLit, setCandlesLit] = useState([true, true, true, true, true]);
@@ -56,12 +56,12 @@ export default function BirthdayCake() {
     <section className="py-24 px-4 relative overflow-hidden">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-16">
-          <p className="text-rose-300 text-sm tracking-[0.3em] mb-4">BIRTHDAY CAKE</p>
+          <p className="text-blue-300 text-sm tracking-[0.3em] mb-4">BIRTHDAY CAKE</p>
           <h2 className="text-4xl md:text-5xl font-display text-white mb-6">
             <span className="text-gradient-gold">许个愿吧</span>
           </h2>
           <p className="text-white/60 max-w-xl mx-auto text-lg font-serif">
-            点击蜡烛，吹灭它们，许下你的心愿
+            点击蜡烛，吹灭它们，许下您的心愿
           </p>
         </div>
 
@@ -102,7 +102,7 @@ export default function BirthdayCake() {
                         />
                       </div>
                     )}
-                    <div className="w-2 h-12 md:h-14 bg-gradient-to-b from-pink-200 via-pink-300 to-pink-400 rounded-full relative">
+                    <div className="w-2 h-12 md:h-14 bg-gradient-to-b from-blue-200 via-blue-300 to-blue-400 rounded-full relative">
                       <div className="absolute inset-x-0 top-1/4 h-px bg-white/30" />
                     </div>
                   </div>
@@ -110,7 +110,7 @@ export default function BirthdayCake() {
               </div>
 
               <div className="relative mt-0">
-                <div className="w-64 md:w-80 h-16 md:h-20 bg-gradient-to-b from-rose-300 via-rose-400 to-rose-500 rounded-t-2xl relative overflow-hidden">
+                <div className="w-64 md:w-80 h-16 md:h-20 bg-gradient-to-b from-blue-300 via-blue-400 to-blue-600 rounded-t-2xl relative overflow-hidden">
                   <div className="absolute inset-0 bg-gradient-to-b from-white/20 to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 h-4 bg-white/10" />
                   <div className="absolute top-2 left-1/2 -translate-x-1/2 flex gap-2">
@@ -122,7 +122,7 @@ export default function BirthdayCake() {
               </div>
 
               <div className="relative">
-                <div className="w-72 md:w-96 h-20 md:h-24 bg-gradient-to-b from-pink-200 via-pink-300 to-pink-400 relative overflow-hidden">
+                <div className="w-72 md:w-96 h-20 md:h-24 bg-gradient-to-b from-blue-200 via-blue-300 to-blue-400 relative overflow-hidden">
                   <div className="absolute inset-0 bg-gradient-to-b from-white/20 to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 h-6 bg-white/10" />
                   <div className="absolute top-3 left-1/2 -translate-x-1/2 flex gap-3">
@@ -142,11 +142,11 @@ export default function BirthdayCake() {
                     ))}
                   </div>
                   <div className="absolute bottom-4 left-6 right-6 flex justify-between">
-                    <div className="w-8 h-8 rounded-full bg-rose-400/60" />
-                    <div className="w-8 h-8 rounded-full bg-pink-400/60" />
-                    <div className="w-8 h-8 rounded-full bg-rose-400/60" />
-                    <div className="w-8 h-8 rounded-full bg-pink-400/60" />
-                    <div className="w-8 h-8 rounded-full bg-rose-400/60" />
+                    <div className="w-8 h-8 rounded-full bg-blue-400/60" />
+                    <div className="w-8 h-8 rounded-full bg-blue-500/60" />
+                    <div className="w-8 h-8 rounded-full bg-blue-400/60" />
+                    <div className="w-8 h-8 rounded-full bg-blue-500/60" />
+                    <div className="w-8 h-8 rounded-full bg-blue-400/60" />
                   </div>
                 </div>
               </div>
@@ -159,7 +159,7 @@ export default function BirthdayCake() {
           <div className="mt-12 text-center">
             <p className="text-white/70 mb-4 font-serif">
               {allBlown 
-                ? '🎉 愿望成真！祝你生日快乐！' 
+                ? '🎉 愿望成真！祝爸爸生日快乐！' 
                 : `还剩 ${litCount} 根蜡烛，点击吹灭吧`
               }
             </p>
@@ -175,7 +175,7 @@ export default function BirthdayCake() {
         </div>
       </div>
 
-      <div className="absolute top-1/2 left-10 w-40 h-40 bg-rose-500/20 rounded-full blur-3xl pointer-events-none animate-float-slow" />
+      <div className="absolute top-1/2 left-10 w-40 h-40 bg-blue-500/20 rounded-full blur-3xl pointer-events-none animate-float-slow" />
       <div className="absolute bottom-20 right-16 w-48 h-48 bg-amber-400/20 rounded-full blur-3xl pointer-events-none animate-float" />
     </section>
   );

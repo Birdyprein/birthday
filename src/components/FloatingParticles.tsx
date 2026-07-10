@@ -14,14 +14,14 @@ interface Particle {
 }
 
 const COLORS = [
-  '#FFB6C1',
-  '#FF69B4',
-  '#FF1493',
-  '#FFD700',
-  '#FFA500',
-  '#FFC0CB',
-  '#FFE4E1',
-  '#FFB347',
+  '#93c5fd',
+  '#60a5fa',
+  '#3b82f6',
+  '#fbbf24',
+  '#f59e0b',
+  '#fde047',
+  '#93c5fd',
+  '#60a5fa',
 ];
 
 const TYPES: Particle['type'][] = ['heart', 'star', 'petal'];
