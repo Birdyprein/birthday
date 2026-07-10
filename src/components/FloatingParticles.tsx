@@ -13,20 +13,22 @@ interface Particle {
   color: string;
 }
 
-const COLORS = [
+const DEFAULT_COLORS = [
   '#93c5fd',
   '#60a5fa',
   '#3b82f6',
   '#fbbf24',
   '#f59e0b',
   '#fde047',
-  '#93c5fd',
-  '#60a5fa',
 ];
 
 const TYPES: Particle['type'][] = ['heart', 'star', 'petal'];
 
-export default function FloatingParticles() {
+interface FloatingParticlesProps {
+  colors?: string[];
+}
+
+export default function FloatingParticles({ colors = DEFAULT_COLORS }: FloatingParticlesProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const particlesRef = useRef<Particle[]>([]);
   const animationRef = useRef<number>(0);
@@ -58,7 +60,7 @@ export default function FloatingParticles() {
         rotationSpeed: (Math.random() - 0.5) * 0.03,
         opacity: Math.random() * 0.6 + 0.2,
         type: TYPES[Math.floor(Math.random() * TYPES.length)],
-        color: COLORS[Math.floor(Math.random() * COLORS.length)],
+        color: colors[Math.floor(Math.random() * colors.length)],
       };
     };
 
@@ -112,6 +114,7 @@ export default function FloatingParticles() {
       ctx.restore();
     };
 
+    particlesRef.current = [];
     for (let i = 0; i < 60; i++) {
       const p = createParticle();
       p.y = Math.random() * canvas.height;
@@ -171,7 +174,7 @@ export default function FloatingParticles() {
       window.removeEventListener('mousemove', handleMouseMove);
       cancelAnimationFrame(animationRef.current);
     };
-  }, []);
+  }, [colors]);
 
   return (
     <canvas

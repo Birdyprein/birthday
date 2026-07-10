@@ -60,6 +60,20 @@
     background-clip: text;
   }
 
+  .text-gradient-rose {
+    background: linear-gradient(135deg, #ffb6c1 0%, #ff69b4 50%, #ff1493 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-green {
+    background: linear-gradient(135deg, #86efac 0%, #4ade80 50%, #16a34a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
   .text-gradient-gold {
     background: linear-gradient(135deg, #fde047 0%, #fbbf24 50%, #f59e0b 100%);
     -webkit-background-clip: text;
@@ -73,10 +87,34 @@
     animation: gradientShift 15s ease infinite;
   }
 
+  .bg-gradient-animated-rose {
+    background: linear-gradient(-45deg, #1a0a1f, #2d1b3d, #4a1942, #1a0a1f, #2d1b3d);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+  }
+
+  .bg-gradient-animated-green {
+    background: linear-gradient(-45deg, #052e16, #064e3b, #065f46, #052e16, #064e3b);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+  }
+
   .glow-blue {
     box-shadow: 0 0 20px rgba(59, 130, 246, 0.5),
                 0 0 40px rgba(59, 130, 246, 0.3),
                 0 0 60px rgba(59, 130, 246, 0.1);
+  }
+
+  .glow-rose {
+    box-shadow: 0 0 20px rgba(255, 105, 180, 0.5),
+                0 0 40px rgba(255, 105, 180, 0.3),
+                0 0 60px rgba(255, 105, 180, 0.1);
+  }
+
+  .glow-green {
+    box-shadow: 0 0 20px rgba(74, 222, 128, 0.5),
+                0 0 40px rgba(74, 222, 128, 0.3),
+                0 0 60px rgba(74, 222, 128, 0.1);
   }
 
   .glow-gold {
